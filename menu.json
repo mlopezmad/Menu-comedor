@@ -1848,6 +1848,91 @@
         "Carne plancha",
         "Pescado plancha"
       ]
+    },
+    "2026-11-30": {
+      "primeros": [
+        "Lentejas curry",
+        "Alcachofas con jamón",
+        "Ensalada de temporada"
+      ],
+      "segundos": [
+        "Pizza bacon con champi",
+        "Lomo asado con salsa",
+        "Filete de lenguado al horno con patata panadera"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
+    },
+    "2026-12-01": {
+      "primeros": [
+        "Falso risotto con setas",
+        "Guisantes rehogados",
+        "Ensalada murciana"
+      ],
+      "segundos": [
+        "Pechuga de pollo con salsa romescu",
+        "Magro con tomate",
+        "Chopitos a la andaluza"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
+    },
+    "2026-12-02": {
+      "primeros": [
+        "Pisto con huevo frito",
+        "Musaka",
+        "Ensalada mixta"
+      ],
+      "segundos": [
+        "Entraña con salsa gaucha",
+        "Costillas miel y romero",
+        "Lubina a la espalda"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
+    },
+    "2026-12-03": {
+      "primeros": [
+        "Judías pintas con oreja",
+        "Hojaldre de pera con queso azul y miel",
+        "Ensalada alemana"
+      ],
+      "segundos": [
+        "Bistec de ternera plancha",
+        "Filete de cerdo a la madrileña",
+        "Salmón con cama de tomate concase"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
+    },
+    "2026-12-04": {
+      "primeros": [
+        "Arroz con carrilleras y setas",
+        "Crema de verduras",
+        "Ensalada de temporada"
+      ],
+      "segundos": [
+        "Croquetas caseras con huevo frito",
+        "Salchichas bratwurst con puré de patata",
+        "Corvina en salsa verde"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
     }
   }
 }
