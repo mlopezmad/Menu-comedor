@@ -1933,6 +1933,69 @@
         "Carne plancha",
         "Pescado plancha"
       ]
+    },
+    "2026-12-07": {
+      "festivo": true,
+      "primeros": [],
+      "segundos": [],
+      "dieta": []
+    },
+    "2026-12-08": {
+      "festivo": true,
+      "primeros": [],
+      "segundos": [],
+      "dieta": []
+    },
+    "2026-12-09": {
+      "primeros": [
+        "Lentejas caseras",
+        "Canelones rellenos de carne gratinados",
+        "Ensalada mixta"
+      ],
+      "segundos": [
+        "Lomo al ajillo",
+        "Conejo a la cazadora",
+        "Fogonero al horno con verduras asadas"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
+    },
+    "2026-12-10": {
+      "primeros": [
+        "Fabada asturiana",
+        "Rollitos primavera",
+        "Huevos rellenos"
+      ],
+      "segundos": [
+        "Entrecot a la parrilla",
+        "Cerdo en salsa agridulce",
+        "Trucha plancha"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
+    },
+    "2026-12-11": {
+      "primeros": [
+        "Arroz caldoso con pollo y verduras",
+        "Crema de puerros",
+        "Ensalada de temporada"
+      ],
+      "segundos": [
+        "Carne mechada con pan de pita",
+        "Contramuslos en adobo andaluz a la plancha",
+        "Bacalao Orly"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
     }
   }
 }
