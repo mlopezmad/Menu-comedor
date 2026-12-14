@@ -1996,6 +1996,91 @@
         "Carne plancha",
         "Pescado plancha"
       ]
+    },
+    "2026-12-14": {
+      "primeros": [
+        "Lentejas estofadas",
+        "Coliflor gratinada",
+        "Ensalada de temporada"
+      ],
+      "segundos": [
+        "Escalope de pollo",
+        "Lomo de Sajonia",
+        "Filetes de lenguado con verduras"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
+    },
+    "2026-12-15": {
+      "primeros": [
+        "Tortellinis en salsa de queso",
+        "Berenjenas Orly con miel",
+        "Ensalada de escarola"
+      ],
+      "segundos": [
+        "Solomillo de cerdo con salsa estrogonoff",
+        "Oreja en salsa",
+        "Boquerones a la andaluza"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
+    },
+    "2026-12-16": {
+      "primeros": [
+        "Garbanzos con manitas de cerdo",
+        "Lasaña de verduras",
+        "Ensalada mixta"
+      ],
+      "segundos": [
+        "Alitas de pollo",
+        "Chuleta de aguja con tomate especiado y gratinada",
+        "Potón plancha"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
+    },
+    "2026-12-17": {
+      "primeros": [
+        "MENÚ ESPECIAL · Caldo de Navidad · Aperitivo incluido: Brocheta de pollo con piña",
+        "Risotto de rape con langostinos",
+        "Ensalada navideña de brotes tiernos con queso de cabra, manzana, nuez y vinagreta de mostaza"
+      ],
+      "segundos": [
+        "Merluza al cava con almejas y espárragos",
+        "Jarrete lacado con reducción de cerveza negra",
+        "Postre · Tarta de chocolate"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
+    },
+    "2026-12-18": {
+      "primeros": [
+        "Arroz negro con sepia",
+        "Crema de verduras",
+        "Torre de cuscús con verduras"
+      ],
+      "segundos": [
+        "San Jacobos",
+        "Parrillada de carne",
+        "Sardinas a la madrileña"
+      ],
+      "dieta": [
+        "Primero de dieta",
+        "Carne plancha",
+        "Pescado plancha"
+      ]
     }
   }
 }
